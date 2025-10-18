@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SearchCar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/admit_green</item>
+        <item name="colorPrimaryVariant">@color/admit_green</item>
+        <item name="android:statusBarColor">@color/admit_green</item>
+
+    </style>
+
+    <style name="Theme.SearchCar" parent="Base.Theme.SearchCar" />
+</resources>

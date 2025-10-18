@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/admit_green"
+    tools:context=".Upload_Activity">
+
+    <ImageView
+        android:id="@+id/backbtn"
+        android:layout_width="@dimen/_50sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:paddingEnd="@dimen/_20sdp"
+        android:textStyle="bold"
+        android:textColor="@color/admit_white"
+        android:textSize="@dimen/_30sdp"
+        android:background="@drawable/backarrow"
+        android:layout_marginRight="@dimen/_280sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload"
+        android:textSize="@dimen/_35sdp"
+        android:textColor="@color/admit_white"
+        android:fontFamily="casual"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/_45sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vehicle Information"
+        android:textSize="@dimen/_33sdp"
+        android:textColor="@color/admit_white"
+        android:fontFamily="casual"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/_100sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        />
+
+    <ImageView
+        android:layout_width="@dimen/_140sdp"
+        android:layout_height="@dimen/_80sdp"
+        android:background="@drawable/caruploadlogo"
+        android:scaleType="centerCrop"
+        android:layout_marginTop="@dimen/_160sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_450sdp"
+        android:layout_marginTop="@dimen/_235sdp"
+        android:background="@drawable/layout_border"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toBottomOf="parent"
+        >
+
+        <EditText
+            android:id="@+id/ownername"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_40sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:background="@drawable/edtextborder"
+            android:fontFamily="sans-serif-condensed"
+            android:hint="Enter Owner Name"
+            android:paddingStart="@dimen/_10sdp"
+            android:textColor="@color/admit_black"
+            android:textColorHint="@color/admit_gray"
+            android:textSize="@dimen/_15sdp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/vehiclebrand"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/edtextborder"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:hint="Enter Vehicle Brand"
+            android:textColor="@color/admit_black"
+            android:textSize="@dimen/_15sdp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:textColorHint="@color/admit_gray"
+            android:paddingStart="@dimen/_10sdp"
+            />
+
+        <EditText
+            android:id="@+id/vehiclerto"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/edtextborder"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:hint="Enter Vehicle RTO"
+            android:textColor="@color/admit_black"
+            android:textSize="@dimen/_15sdp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:textColorHint="@color/admit_gray"
+            android:paddingStart="@dimen/_10sdp"
+            />
+
+        <EditText
+            android:id="@+id/vehiclenumber"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/edtextborder"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:hint="Enter Vehicle Number (GJ-18-Z-1234)"
+            android:textColor="@color/admit_black"
+            android:textSize="@dimen/_15sdp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:textColorHint="@color/admit_gray"
+            android:paddingStart="@dimen/_10sdp"
+            />
+
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:text="Save"
+            android:textSize="@dimen/_15sdp"
+            android:textStyle="bold"
+            android:background="@drawable/edtextborder"
+            android:fontFamily="sans-serif-condensed-medium"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintTop_toBottomOf="parent"
+            />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

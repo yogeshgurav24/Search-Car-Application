@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="admit_black">#FF000000</color>
+    <color name="admit_white">#FFFFFFFF</color>
+    <color name="admit_green">#4fa853</color>
+    <color name="admit_gray">#666766</color>
+    <color name="admit_blue">#3B3BF8</color>
+    <color name="admit_dark">#171723</color>
+    <color name="admit_red">#F30505</color>
+
+
+</resources>

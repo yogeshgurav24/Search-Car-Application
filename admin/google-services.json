@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "125786126325",
+    "firebase_url": "https://search-car-34cd0-default-rtdb.firebaseio.com",
+    "project_id": "search-car-34cd0",
+    "storage_bucket": "search-car-34cd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125786126325:android:78ba4945dc7cbb553f52bc",
+        "android_client_info": {
+          "package_name": "com.demo.project.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmdPm0vEY-EG05FBMASh5R9qZZa62MO08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125786126325:android:41e57f4f9f9aa8af3f52bc",
+        "android_client_info": {
+          "package_name": "com.demo.project.searchcar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmdPm0vEY-EG05FBMASh5R9qZZa62MO08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
